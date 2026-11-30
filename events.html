@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b32">
+  <meta name="description" content="Find events at Freckenham Village Hall, St Andrew's Church and Parish Council.">
+  <title>Village Events | Freckenham Village</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="homepage.css">
+</head>
+<body class="village-page">
+  
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="home-header">
+    <div class="frame header-row">
+      <a class="wordmark" href="index.html">Freckenham<span>On the edge of Suffolk</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="events.html" aria-current="page">Events</a>
+        <a href="village-hall.html">Village Hall</a>
+        <a href="church.html">Church</a>
+        <a href="parish-council.html">Parish Council</a>
+        <a href="allotments.html">Allotments</a>
+        <a href="history.html">History</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="events events-page-content section-pad" aria-labelledby="page-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Put it in the diary</p>
+            <h1 id="page-title">The village calendar.</h1>
+            <p>Find what's happening at the Village Hall, St Andrew's Church and Parish Council. Choose a place to see its listings.</p>
+          </div>
+          <a class="button" href="mailto:news@freckenhamvillage.com?subject=Freckenham%20event">Add an event <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="event-tabs" role="tablist" aria-label="Filter events by location">
+          <button class="event-tab is-active" id="tab-all" type="button" role="tab" aria-selected="true" aria-controls="panel-all" tabindex="0">All events</button>
+          <button class="event-tab" id="tab-village-hall" type="button" role="tab" aria-selected="false" aria-controls="panel-village-hall" tabindex="-1">Village Hall</button>
+          <button class="event-tab" id="tab-church" type="button" role="tab" aria-selected="false" aria-controls="panel-church" tabindex="-1">Church</button>
+          <button class="event-tab" id="tab-council" type="button" role="tab" aria-selected="false" aria-controls="panel-council" tabindex="-1">Parish Council</button>
+        </div>
+        <div class="event-panels">
+          <section class="event-panel" id="panel-all" role="tabpanel" aria-labelledby="tab-all" tabindex="0"><div class="empty-icon" aria-hidden="true">✳</div><div><h3>Nothing listed just yet</h3><p>Upcoming Village Hall, Church and Parish Council events will appear here as dates are shared.</p><a href="mailto:news@freckenhamvillage.com?subject=Freckenham%20event">Send us an event <span aria-hidden="true">↗</span></a></div></section>
+          <section class="event-panel" id="panel-village-hall" role="tabpanel" aria-labelledby="tab-village-hall" tabindex="0" hidden><div class="empty-icon" aria-hidden="true">⌂</div><div><h3>Village Hall events</h3><p>No upcoming Village Hall dates have been shared yet. Send in an event to add it to the calendar.</p><a href="mailto:news@freckenhamvillage.com?subject=Village%20Hall%20event">Share a Village Hall event <span aria-hidden="true">↗</span></a></div></section>
+          <section class="event-panel" id="panel-church" role="tabpanel" aria-labelledby="tab-church" tabindex="0" hidden><div class="empty-icon" aria-hidden="true">✝</div><div><h3>Church events</h3><p>No upcoming church dates have been shared yet. Send in a service, gathering or church-community event.</p><a href="mailto:news@freckenhamvillage.com?subject=Church%20event">Share a church event <span aria-hidden="true">↗</span></a></div></section>
+          <section class="event-panel" id="panel-council" role="tabpanel" aria-labelledby="tab-council" tabindex="0" hidden><div class="empty-icon" aria-hidden="true">▤</div><div><h3>Parish Council meetings</h3><p>No upcoming Parish Council dates have been shared yet. Send in a meeting date to add it to the calendar.</p><a href="mailto:news@freckenhamvillage.com?subject=Parish%20Council%20event">Share a Council date <span aria-hidden="true">↗</span></a></div></section>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <footer><div class="frame"><div class="footer-branding"><a class="wordmark" href="index.html">Freckenham<span>On the edge of Suffolk</span></a><p class="footer-site-credit">Website admin and creator: Nathan J Neal.<br>Village Logo: Shane and Kyle Quinn</p></div><a href="mailto:news@freckenhamvillage.com">Get in touch &nearr;</a></div></footer>
+  <script src="village-events.js" defer></script>
+  <script src="site.js" defer></script>
+</body>
+</html>

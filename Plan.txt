@@ -1,0 +1,36 @@
+	Cost
+Domain name:
+www.freckenhamvillage.com 		£8.43 per annum (namecheap)
+www.freckenhamvillage.co.uk		£5.22 per annum (namecheap)
+
+Hosting the domain:		                  £
+Business via www.hostinger.com 	24 months 123.55 (61.77 per annum)		
+Launch via www.zume.net 		 1 months   6.00 (72.00 per annum)		2 site	10GB storage	2 CPU 2GB RAM		
+Ultimate via www.zume.net		 1 months  10.00 (120.00 per annum)		∞ site	50GB storage	4 CPU 4GB RAM
+Amethyst via www.krystal.io		 1 months   7.00 (84.00 per annum)		1 site	10GB storage	1 CPU 2GB RAM
+Ruby via www.krystal.io			 1 month   11.00 (132.00 per annum)		5 site	25GB storage	2 CPU 4GB RAM
+
+Pages
+-Parish Council
+-Village Hall
+-Allotments
+Information on when it was built and the history, how much it is to rent and pictures of the village hall
+-Church
+Map
+Names of all the people buried in the church 
+information on the history of the church 
+-History 
+-Gallery
+
+Things to add
+-Bin collection days
+-Map of the village, maybe one that is hand drawn 
+
+
+
+#for adding events and news#
+<article>
+  <h3>[Event title]</h3>
+  <p><time datetime="YYYY-MM-DDThh:mm">[Date and time]</time></p>
+  <p>[Details and venue]</p>
+</article>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b32">
+  <meta name="description" content="Photos of the landmarks, buildings and objects that tell Freckenham’s story.">
+  <title>History Gallery | Freckenham Village</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="homepage.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="home-header">
+    <div class="frame header-row">
+      <a class="wordmark" href="index.html">Freckenham<span>On the edge of Suffolk</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="events.html">Events</a>
+        <a href="village-hall.html">Village Hall</a>
+        <a href="church.html">Church</a>
+        <a href="parish-council.html">Parish Council</a>
+        <a href="allotments.html">Allotments</a>
+        <a href="history.html">History</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+    </div>
+  </header>
+  <main class="frame gallery" id="main">
+    <a class="gallery-back" href="gallery.html"><span aria-hidden="true">←</span> Village gallery</a>
+    <header class="gallery-heading">
+      <h1>History</h1>
+      <p>Photos of the landmarks, buildings and objects that tell Freckenham’s story.</p>
+    </header>
+    <nav class="gallery-collection-nav" aria-label="Gallery collections">
+      <a href="gallery-church.html">Church</a>
+      <a href="gallery-village-hall.html">Village Hall</a>
+      <a href="gallery-allotments.html">Allotments</a>
+      <a href="gallery-landscape.html">Landscape</a>
+      <a href="gallery-history.html" aria-current="page">History</a>
+    </nav>
+    <div class="gallery-photo-grid village-photo-gallery">
+      <button class="village-photo-trigger" type="button" aria-label="Enlarge photo showing The village sign in Freckenham" data-photographer="Adrian S Pye" data-credit-source="https://www.geograph.org.uk/photo/6753171" data-credit-license="https://creativecommons.org/licenses/by-sa/2.0/" data-full-src="images/gallery/history/freckenham-village-sign.jpg">
+        <img src="images/gallery/history/thumbs/freckenham-village-sign.jpg" width="480" height="360" alt="The village sign in Freckenham" loading="lazy" decoding="async">
+      </button>
+      <button class="village-photo-trigger" type="button" aria-label="Enlarge photo showing Village sign and a stone on a snowy verge" data-photographer="Simon Cock" data-full-src="images/gallery/history/web/DSC00107.jpg">
+        <img src="images/gallery/history/thumbs/DSC00107.jpg" width="480" height="360" alt="Village sign and a stone on a snowy verge" loading="lazy" decoding="async">
+      </button>
+      <button class="village-photo-trigger" type="button" aria-label="Enlarge photo showing Archive photograph of a harvesting machine in a field" data-full-src="images/gallery/history/IMG_20230222_13523058A.jpg">
+        <img src="images/gallery/history/thumbs/IMG_20230222_13523058A.jpg" width="480" height="360" alt="Archive photograph of a harvesting machine in a field" loading="lazy" decoding="async">
+      </button>
+      <button class="village-photo-trigger" type="button" aria-label="Enlarge photo showing Archive photograph of a crop field" data-full-src="images/gallery/history/IMG_20230222_13523058C.jpg">
+        <img src="images/gallery/history/thumbs/IMG_20230222_13523058C.jpg" width="480" height="360" alt="Archive photograph of a crop field" loading="lazy" decoding="async">
+      </button>
+      <button class="village-photo-trigger" type="button" aria-label="Enlarge photo showing Archive photograph of a tractor and lorry in a field" data-full-src="images/gallery/history/IMG_20230222_13523058D.jpg">
+        <img src="images/gallery/history/thumbs/IMG_20230222_13523058D.jpg" width="480" height="360" alt="Archive photograph of a tractor and lorry in a field" loading="lazy" decoding="async">
+      </button>
+      <button class="village-photo-trigger" type="button" aria-label="Enlarge photo showing Framed historic group photograph" data-full-src="images/gallery/history/IMG_20230224_13244731B.jpg">
+        <img src="images/gallery/history/thumbs/IMG_20230224_13244731B.jpg" width="480" height="360" alt="Framed historic group photograph" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <dialog class="village-photo-dialog gallery-photo-dialog" aria-label="Enlarged photo" aria-describedby="gallery-photo-credit">
+      <button class="village-photo-close" type="button" aria-label="Close enlarged photo" autofocus>&times;</button>
+      <figure>
+        <img alt="">
+        <figcaption id="gallery-photo-credit" data-photo-credit></figcaption>
+      </figure>
+    </dialog>
+  </main>
+  <footer><div class="frame"><div class="footer-branding"><a class="wordmark" href="index.html">Freckenham<span>On the edge of Suffolk</span></a><p class="footer-site-credit">Website admin and creator: Nathan J Neal.<br>Village Logo: Shane and Kyle Quinn</p></div><a href="mailto:news@freckenhamvillage.com">Get in touch &nearr;</a></div></footer>
+  <script src="site.js" defer></script>
+</body>
+</html>

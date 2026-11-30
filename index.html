@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b32">
+  <meta name="description" content="Village news, local history and upcoming events in Freckenham, Suffolk.">
+  <title>Freckenham Village | News, History & Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="homepage.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="home-header">
+    <div class="frame header-row">
+      <a class="wordmark" href="index.html">Freckenham<span>On the edge of Suffolk</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="events.html">Events</a>
+        <a href="village-hall.html">Village Hall</a>
+        <a href="church.html">Church</a>
+        <a href="parish-council.html">Parish Council</a>
+        <a href="allotments.html">Allotments</a>
+        <a href="history.html">History</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+    </div>
+  </header>
+  <main class="landing-main" id="main">
+    <section class="landing-hero" aria-labelledby="welcome">
+      <img class="landing-hero-image" src="images/gallery/church/gallery-DSC00206.jpg" width="1800" height="1200" alt="" fetchpriority="high">
+      <div class="landing-hero-shade"></div>
+      <div class="frame landing-hero-content">
+        <h1 id="welcome">Welcome to<br><em>Freckenham</em></h1>
+        <p class="landing-hero-intro">A little corner of Suffolk with a long story, a welcoming community and plenty of village life to discover.</p>
+        <a class="action" href="#village-guide">Explore the village <span aria-hidden="true">&darr;</span></a>
+      </div>
+      <p class="landing-photo-credit">St Andrew's Church &middot; Photo by Simon Cock</p>
+    </section>
+    <div class="frame landing-content">
+      <section class="directory" id="village-guide" aria-labelledby="guide-heading">
+        <div class="village-overview">
+          <div class="village-copy">
+            <div class="landing-section-heading">
+              <div><p class="landing-eyebrow">Get to know the village</p><h2 id="guide-heading">Discover Freckenham.</h2></div>
+            </div>
+            <div class="village-introduction">
+              <p>Nestled in the beautiful Suffolk countryside, close to the Cambridgeshire border, Freckenham is a traditional rural village with a fascinating history and a strong sense of community.</p>
+              <p>With origins dating back thousands of years, Freckenham has a rich heritage stretching from Neolithic settlements and Iron Age discoveries to Saxon and medieval times. First recorded in 896, the village has witnessed centuries of change, yet retains much of its historic character.</p>
+              <p>At the heart of the village stands the beautiful Church of St Andrew, parts of which date back to the late 12th century. Nearby, the ancient earthworks and Beacon Mound offer a glimpse into Freckenham's defensive past. The village is also home to the historic Golden Boar Inn, a 16th-century building that has long been part of village life.</p>
+              <p>The Lee Brook, a tributary of the River Lark, winds its way through the village, surrounded by open farmland and peaceful countryside. The village recreation ground provides a space for residents and families to enjoy outdoor activities, while the village hall remains an important centre for local gatherings and events.</p>
+              <p>Although small in size, Freckenham has a distinctive character shaped by its history, countryside and community. Whether you are a long-standing resident, a newcomer or simply visiting, we hope this website helps you discover everything that makes Freckenham special.</p>
+            </div>
+          </div>
+          <div class="village-photo-grid" aria-label="Scenes from Freckenham">
+            <section class="village-photo village-slideshow" data-slideshow="landmarks" role="region" aria-roledescription="carousel" aria-label="Church and village landmarks">
+            </section>
+            <section class="village-photo village-slideshow" data-slideshow="countryside" role="region" aria-roledescription="carousel" aria-label="Village and countryside">
+            </section>
+          </div>
+        </div>
+        <div class="places">
+          <a href="village-hall.html"><span class="place-category">Gather</span><h3>Village Hall</h3><p>A place for groups, gatherings and celebrations.</p><span class="place-arrow" aria-hidden="true">↗</span></a>
+          <a href="allotments.html"><span class="place-category">Grow</span><h3>Allotments</h3><p>Find out about growing together in the village.</p><span class="place-arrow" aria-hidden="true">↗</span></a>
+          <a href="church.html"><span class="place-category">Belong</span><h3>St Andrew's Church</h3><p>Discover the parish church and its place in village life.</p><span class="place-arrow" aria-hidden="true">↗</span></a>
+          <a href="parish-council.html"><span class="place-category">Take part</span><h3>Parish Council</h3><p>Find information about local meetings and parish business.</p><span class="place-arrow" aria-hidden="true">↗</span></a>
+          <a href="history.html"><span class="place-category">Remember</span><h3>Village history</h3><p>Explore the landmarks, photographs and memories of Freckenham.</p><span class="place-arrow" aria-hidden="true">↗</span></a>
+          <a href="gallery.html"><span class="place-category">Explore</span><h3>Photo gallery</h3><p>Take a closer look around the village and its surroundings.</p><span class="place-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </div>
+    <section class="noticeboard-section" aria-label="Village noticeboard">
+      <div class="frame noticeboard-layout">
+        <section class="diary" aria-label="Village event calendar" hidden>
+          <div class="diary-calendar">
+            <div class="diary-head">
+              <button type="button" class="diary-prev" id="diary-prev" aria-label="Previous month">&larr;</button>
+              <h3 class="diary-month" id="diary-month" aria-live="polite"></h3>
+              <button type="button" class="diary-next" id="diary-next" aria-label="Next month">&rarr;</button>
+            </div>
+            <div class="diary-week" aria-hidden="true"><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div>
+            <div class="diary-days" role="group" aria-labelledby="diary-month"></div>
+          </div>
+          <div class="diary-details" aria-live="polite" aria-atomic="true"></div>
+          <ul class="diary-legend" aria-label="Calendar event venues">
+            <li><span class="diary-event-dot diary-event-dot-church" aria-hidden="true"></span>Church</li>
+            <li><span class="diary-event-dot diary-event-dot-village-hall" aria-hidden="true"></span>Village Hall</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+    <section class="landing-contribute" aria-labelledby="contribute-title">
+      <div class="frame landing-contribute-inner">
+        <div><p class="landing-eyebrow">Made by the community</p><h2 id="contribute-title">Help tell Freckenham's story.</h2><p>Have a photograph, memory or bit of village news to share? We'd love to hear from you.</p></div>
+        <a class="action" href="mailto:news@freckenhamvillage.com?subject=Freckenham%20village%20news">Get in touch <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="frame footer-content"><div class="footer-branding"><a class="wordmark" href="index.html">Freckenham<span>On the edge of Suffolk</span></a><p class="footer-site-credit">Website admin and creator: Nathan J Neal.<br>Village Logo: Shane and Kyle Quinn</p></div><section class="footer-credits" aria-labelledby="footer-credits-title"><h2 id="footer-credits-title">Sources &amp; acknowledgements</h2><p>Have you shared information or resources used on this site? Send us the source and your preferred credit; confirmed acknowledgements will be listed here.</p><a class="footer-credit-link" href="mailto:news@freckenhamvillage.com?subject=Freckenham%20source%20or%20credit">Share a source or request a credit <span aria-hidden="true">↗</span></a></section></div></footer>
+  <script src="village-events.js" defer></script>
+  <script src="site.js" defer></script>
+</body>
+</html>
