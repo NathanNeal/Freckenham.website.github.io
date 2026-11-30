@@ -390,6 +390,13 @@ footer { border-top: 1px solid #cfd4c8; padding: 2rem 0; }
 }
 .village-page .village-hall-hero p.village-hall-photo-credit { color: var(--cream); }
 .village-hall-page .org-detail-section.section-pad { padding-block: clamp(1.5rem, 3vw, 2rem); }
+.village-hall-page .org-detail-grid .org-detail-copy > p:not(.eyebrow) { max-width: none; }
+@media (width > 760px) {
+  .village-hall-page .org-detail-grid {
+    grid-template-columns: minmax(0, 1fr) clamp(16rem, 27%, 23rem);
+    gap: clamp(1.5rem, 3vw, 2.5rem);
+  }
+}
 .village-page .archive-section,
 .village-page .org-detail-section,
 .village-page .events,
