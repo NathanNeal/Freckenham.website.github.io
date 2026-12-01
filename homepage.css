@@ -895,7 +895,10 @@ footer > .frame > a:last-child { font-size: .85rem; font-weight: 600; }
   border-radius: 12px;
   background: #e5ebd9;
 }
-.village-slideshow { isolation: isolate; }
+.village-slideshow {
+  isolation: isolate;
+  border: 1px solid #c8d2c8;
+}
 .village-photo-slide {
   position: absolute;
   inset: 0;
