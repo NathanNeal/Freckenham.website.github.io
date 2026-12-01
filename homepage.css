@@ -1012,7 +1012,6 @@ footer > .frame > a:last-child { font-size: .85rem; font-weight: 600; }
   flex: 1;
   min-height: 9rem;
   overflow-y: auto;
-  overscroll-behavior: contain;
   scrollbar-gutter: stable;
 }
 .diary-legend { display: flex; flex-wrap: wrap; gap: .6rem 1rem; margin: .75rem 0 0; padding: 0; list-style: none; color: #58655d; font-size: .8rem; }
