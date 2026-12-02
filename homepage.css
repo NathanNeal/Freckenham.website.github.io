@@ -800,6 +800,13 @@ footer > .frame > a:last-child { font-size: .85rem; font-weight: 600; }
   from { opacity: 0; transform: translateX(14px); }
   to { opacity: 1; transform: translateX(0); }
 }
+@keyframes landing-snowflakes-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.landing-home-header .header-snowflakes span {
+  animation: landing-snowflakes-fade-in var(--flake-fade-duration, 1.4s) ease-out var(--flake-fade-delay, 0s) both;
+}
 @media (min-width: 701px) {
   .landing-home-header:not(.is-compact) #site-nav a {
     animation: landing-nav-slide-in .36s ease-out both;
@@ -1132,6 +1139,7 @@ footer > .frame > a:last-child { font-size: .85rem; font-weight: 600; }
   .landing-main > .landing-contribute,
   .landing-main ~ .site-footer { animation: none; }
   .landing-home-header:not(.is-compact) #site-nav a { animation: none; }
+  .landing-home-header .header-snowflakes span { animation: none; }
   .landing-main .places a,
   .landing-hero .action,
   .village-photo img,

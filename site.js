@@ -11,6 +11,10 @@ if (siteHeader) {
   for (const symbol of '❄❅❆❄❅❆❄❅❆❄') {
     const flake = document.createElement('span');
     flake.textContent = symbol;
+    if (siteHeader.classList.contains('landing-home-header')) {
+      flake.style.setProperty('--flake-fade-duration', `${(0.9 + Math.random() * 1.1).toFixed(2)}s`);
+      flake.style.setProperty('--flake-fade-delay', `${(Math.random() * 0.4).toFixed(2)}s`);
+    }
     snowflakes.append(flake);
   }
   siteHeader.append(snowflakes);
