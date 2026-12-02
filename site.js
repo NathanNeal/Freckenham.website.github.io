@@ -148,10 +148,10 @@ document.querySelectorAll('[data-slideshow]').forEach((slideshow) => {
     if (index === 0) slide.classList.add('is-current');
 
     const image = document.createElement('img');
-    image.src = `images/gallery/index/${file}`;
+    image.dataset.src = `images/gallery/index/web/${file}`;
     image.alt = alt;
     image.loading = index === 0 ? 'eager' : 'lazy';
-    if (index === 0) image.fetchPriority = 'high';
+    image.fetchPriority = index === 0 ? 'high' : 'low';
     slide.append(image);
 
     if (photographer) {
@@ -175,10 +175,24 @@ document.querySelectorAll('[data-slideshow]').forEach((slideshow) => {
   slideshow.replaceChildren(...slides);
 
   let activeIndex = 0;
+  function loadSlideImage(index) {
+    const image = slides[index].querySelector('img');
+    if (!image.dataset.src) return;
+
+    image.loading = 'eager';
+    image.src = image.dataset.src;
+    delete image.dataset.src;
+  }
+
+  loadSlideImage(activeIndex);
+
   function showNextSlide() {
     const previousSlide = slides[activeIndex];
     activeIndex = (activeIndex + 1) % slides.length;
     const nextSlide = slides[activeIndex];
+
+    loadSlideImage(activeIndex);
+    loadSlideImage((activeIndex + 1) % slides.length);
 
     previousSlide.classList.remove('is-current');
     previousSlide.classList.add('is-leaving');
@@ -192,6 +206,7 @@ document.querySelectorAll('[data-slideshow]').forEach((slideshow) => {
   }
 
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    loadSlideImage((activeIndex + 1) % slides.length);
     window.setInterval(() => {
       if (document.visibilityState === 'visible') showNextSlide();
     }, 5000);
