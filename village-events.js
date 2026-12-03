@@ -649,6 +649,9 @@ function eventList(events, includeDate = false, summaryOnly = false) {
       const dateLabel = document.createElement('time');
       dateLabel.className = 'event-card-date';
       dateLabel.dateTime = event.date;
+      const weekday = document.createElement('span');
+      weekday.className = 'event-card-weekday';
+      weekday.textContent = date.toLocaleDateString('en-GB', {weekday:'short'});
       const day = document.createElement('span');
       day.className = 'event-card-day';
       day.textContent = date.getDate();
@@ -658,7 +661,7 @@ function eventList(events, includeDate = false, summaryOnly = false) {
       const year = document.createElement('span');
       year.className = 'event-card-year';
       year.textContent = date.getFullYear();
-      dateLabel.append(day, month, year);
+      dateLabel.append(weekday, day, month, year);
 
       const content = document.createElement('div');
       content.className = 'event-card-content';

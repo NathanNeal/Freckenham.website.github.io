@@ -196,6 +196,18 @@ footer { border-top: 1px solid #cfd4c8; padding: 2rem 0; }
   font-size: 2.2rem;
   white-space: nowrap;
 }
+.home-header .wordmark > .wordmark-title {
+  display: inline-block;
+  margin: 0;
+  font: inherit;
+  text-transform: none;
+  letter-spacing: inherit;
+}
+.home-header .wordmark > .wordmark-title > .wordmark-letter {
+  font: inherit;
+  text-transform: inherit;
+  letter-spacing: inherit;
+}
 .home-header .wordmark::before {
   position: absolute;
   top: 50%;
@@ -782,6 +794,25 @@ footer > .frame > a:last-child { font-size: .85rem; font-weight: 600; }
 
 .landing-main { overflow: hidden; }
 .landing-home-header { animation: landing-fade-in .45s ease-out both; }
+.landing-home-header .wordmark > span:not(.wordmark-title) {
+  animation: wordmark-text-in .45s ease-out both;
+}
+.landing-home-header .wordmark-letter {
+  display: inline-block;
+  transform-origin: 50% 100%;
+  animation: wordmark-letter-in .5s cubic-bezier(.16, 1, .3, 1) both;
+}
+.landing-home-header .wordmark-letter:nth-child(1) { animation-delay: .45s; }
+.landing-home-header .wordmark-letter:nth-child(2) { animation-delay: .5s; }
+.landing-home-header .wordmark-letter:nth-child(3) { animation-delay: .55s; }
+.landing-home-header .wordmark-letter:nth-child(4) { animation-delay: .6s; }
+.landing-home-header .wordmark-letter:nth-child(5) { animation-delay: .65s; }
+.landing-home-header .wordmark-letter:nth-child(6) { animation-delay: .7s; }
+.landing-home-header .wordmark-letter:nth-child(7) { animation-delay: .75s; }
+.landing-home-header .wordmark-letter:nth-child(8) { animation-delay: .8s; }
+.landing-home-header .wordmark-letter:nth-child(9) { animation-delay: .85s; }
+.landing-home-header .wordmark-letter:nth-child(10) { animation-delay: .9s; }
+.landing-home-header .wordmark > span:not(.wordmark-title) { animation-delay: .56s; }
 .landing-main > .landing-hero,
 .landing-main > .landing-content,
 .landing-main > .noticeboard-section,
@@ -795,6 +826,14 @@ footer > .frame > a:last-child { font-size: .85rem; font-weight: 600; }
 @keyframes landing-fade-in {
   from { opacity: 0; }
   to { opacity: 1; }
+}
+@keyframes wordmark-text-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes wordmark-letter-in {
+  from { opacity: 0; transform: translateY(.45em) rotateX(-80deg) scale(.8); }
+  to { opacity: 1; transform: translateY(0) rotateX(0) scale(1); }
 }
 @keyframes interior-page-fade-in {
   from { opacity: 0; }
@@ -1142,6 +1181,8 @@ main:not(.landing-main) { animation-delay: .1s; }
   .landing-main > .landing-contribute,
   .landing-main ~ .site-footer { animation: none; }
   .landing-home-header:not(.is-compact) #site-nav a { animation: none; }
+  .landing-home-header .wordmark-letter,
+  .landing-home-header .wordmark > span:not(.wordmark-title) { animation: none; }
   .landing-home-header .header-snowflakes span { animation: none; }
   .landing-main .places a,
   .landing-hero .action,
