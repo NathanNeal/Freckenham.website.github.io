@@ -5,6 +5,7 @@
   --beige: #d7c5a5;
   --beige-soft: #eee7dc;
   --heading-font: "Lora", Georgia, serif;
+  font-size: clamp(14px, calc(.25vw + 13px), 16px);
 }
 * { box-sizing: border-box; }
 body { margin: 0; color: var(--forest); background: var(--cream); font: 1.125rem/1.55 "DM Sans", sans-serif; }
@@ -659,7 +660,12 @@ footer { border-top: 1px solid #cfd4c8; padding: 2rem 0; }
 .allotment-hero-availability small { font-size: .8rem; font-weight: 500; }
 @media (max-width: 760px) {
   .allotment-hero .page-hero-grid { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
-  .allotment-hero .page-hero-grid h1 { font-size: clamp(2.7rem, 10vw, 4rem); }
+  .allotment-hero .page-hero-grid h1 {
+    max-width: none;
+    font-size: clamp(1.1rem, 5.5vw, 1.5rem);
+    letter-spacing: -.04em;
+    white-space: nowrap;
+  }
   .allotment-hero-photo { width: min(100%, 34rem); justify-self: center; transform: none; }
 }
 .allotment-calendar {
@@ -1255,7 +1261,7 @@ main:not(.landing-main) { animation-delay: .1s; }
       linear-gradient(0deg, rgba(20, 48, 39, .5), transparent 60%);
   }
   .landing-hero-content { padding-block: 4rem 5rem; }
-  .landing-hero h1 { font-size: clamp(3.6rem, 16vw, 5.2rem); }
+  .landing-hero h1 { font-size: clamp(1.75rem, 9vw, 3.2rem); }
   .landing-photo-credit,
   .village-hall-photo-credit,
   .church-photo-credit {
@@ -1276,7 +1282,6 @@ main:not(.landing-main) { animation-delay: .1s; }
   .landing-main .places a { min-height: 135px; }
 }
 @media (width < 335px) {
-  :root { font-size: 90%; }
   body { overflow-wrap: anywhere; }
 
   .home-header.is-compact .header-row { flex-wrap: nowrap; }

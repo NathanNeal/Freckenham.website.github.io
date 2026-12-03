@@ -425,7 +425,7 @@ const villageEvents = [
     date: '2027-02-27',
     title: 'Last Dance Saloon',
     description: 'Live Theatre Performance',
-    time: '',
+    time: '19:00',
     venue: 'Village Hall',
     price: '',
     contact: '',
