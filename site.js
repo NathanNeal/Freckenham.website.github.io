@@ -220,6 +220,7 @@ if (villagePhotoGalleries.length && villagePhotoDialog) {
   const enlargedPhoto = villagePhotoDialog.querySelector('img');
   const closePhotoButton = villagePhotoDialog.querySelector('.village-photo-close');
   const photoCredit = villagePhotoDialog.querySelector('[data-photo-credit]');
+  const defaultPhotoCredit = photoCredit ? photoCredit.textContent : '';
 
   villagePhotoGalleries.forEach((gallery) => {
     gallery.addEventListener('click', (event) => {
@@ -231,20 +232,24 @@ if (villagePhotoGalleries.length && villagePhotoDialog) {
       enlargedPhoto.alt = photo.alt;
 
       if (photoCredit) {
-        const { photographer, creditSource, creditLicense } = trigger.dataset;
-        const credit = photographer ? `Photo by ${photographer}` : 'Photographer not recorded.';
-        photoCredit.textContent = credit;
-        if (creditSource) {
-          const sourceLink = document.createElement('a');
-          sourceLink.href = creditSource;
-          sourceLink.textContent = credit;
-          photoCredit.replaceChildren(sourceLink);
-        }
-        if (creditLicense) {
-          const licenseLink = document.createElement('a');
-          licenseLink.href = creditLicense;
-          licenseLink.textContent = 'CC BY-SA 2.0';
-          photoCredit.append(' · ', licenseLink);
+        const { caption, photographer, creditSource, creditLicense } = trigger.dataset;
+        if (caption) {
+          photoCredit.textContent = caption;
+        } else {
+          const credit = photographer ? `Photo by ${photographer}` : defaultPhotoCredit;
+          photoCredit.textContent = credit;
+          if (creditSource) {
+            const sourceLink = document.createElement('a');
+            sourceLink.href = creditSource;
+            sourceLink.textContent = credit;
+            photoCredit.replaceChildren(sourceLink);
+          }
+          if (creditLicense) {
+            const licenseLink = document.createElement('a');
+            licenseLink.href = creditLicense;
+            licenseLink.textContent = 'CC BY-SA 2.0';
+            photoCredit.append(' · ', licenseLink);
+          }
         }
       }
 
@@ -265,7 +270,7 @@ if (villagePhotoGalleries.length && villagePhotoDialog) {
   villagePhotoDialog.addEventListener('close', () => {
     enlargedPhoto.removeAttribute('src');
     enlargedPhoto.alt = '';
-    if (photoCredit) photoCredit.textContent = '';
+    if (photoCredit) photoCredit.textContent = defaultPhotoCredit;
   });
 }
 
